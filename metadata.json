@@ -1,0 +1,5 @@
+{
+  "name": "Pinteract",
+  "description": "A Pinterest-inspired masonry layout application with infinite scroll and dark mode support.",
+  "requestFramePermissions": []
+}
